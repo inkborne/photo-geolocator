@@ -1,0 +1,73 @@
+# ========== 运行时数据（含 API Key，绝对不能提交！） ==========
+# 整个 data/ 都是程序运行时生成的（配置、运行记录、瓦片、日志、预览图）。
+# 其中 data/config.json 明文存着 DeepSeek / 高德 / 百度 密钥，泄露即作废。
+data/**
+# 例外：测试用的样图需要随仓库提交，目录与内容都要放行
+!data/fixtures/
+!data/fixtures/**
+
+# ========== 常见密钥 / 本机凭据 ==========
+# 即使以后配置目录换位置，也不能让这些文件混进提交。
+.env
+.env.*
+!.env.example
+config.json
+config.json.bak
+config.json.tmp
+*credentials*.json
+*secret*.json
+*.pem
+*.crt
+*.key
+*.p12
+*.pfx
+
+# ========== 构建产物（体积大、可重建，不提交） ==========
+build/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.exe
+*.zip
+*.7z
+
+# ========== 本地检查 / 体检报告（非项目内容，个人工作产物） ==========
+geo_startup.log
+体检输出.txt
+代码体检报告*.md
+代码审查报告.md
+*.log
+
+# ========== Python / 虚拟环境 ==========
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ========== 编辑器 / 系统 ==========
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ========== 打包临时文件 ==========
+*.spec.bak
+*.tmp
+*.bak
+
+# ========== 测试运行时产生的临时目录 / 缓存（散落在仓库根目录） ==========
+tmp*/
+tiles/
+.local-archive/
+
+# ========== 项目本地数据（WorkBuddy 内存等，不提交） ==========
+.workbuddy/

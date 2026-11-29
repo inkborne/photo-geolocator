@@ -1,0 +1,16 @@
+# Auto detect text files and normalize line endings
+* text=auto
+
+# Windows scripts keep CRLF
+*.bat eol=crlf
+*.ps1 eol=crlf
+
+# Shell scripts keep LF
+*.sh eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.pdf binary

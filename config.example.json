@@ -1,0 +1,29 @@
+{
+  "_note": "示例配置。复制到 data/config.json 后用 GUI「设置」填写即可；真实密钥切勿提交！推荐用环境变量 DEEPSEEK_API_KEY 注入，避免密钥落盘。",
+  "base_url": "https://api.deepseek.com",
+  "api_key": "",
+  "model": "deepseek-flash",
+  "temperature": 0.2,
+  "timeout": 120,
+  "enable_reverse_search": true,
+  "enable_ocr": true,
+  "ocr_engine": "auto",
+  "reverse_engine": "baidu",
+  "reverse_all_out": false,
+  "chrome_path": "",
+  "vision": {
+    "_note": "可选：填任意 OpenAI 兼容视觉端点（如通义千问 qwen-vl-max-plus、智谱 glm-4v-plus），读字与卫星回验会改用它",
+    "enabled": false,
+    "base_url": "",
+    "api_key": "",
+    "model": ""
+  },
+  "amap_key": "",
+  "baidu_key": "",
+  "proxy": "",
+  "ca_bundle": "",
+  "last_dir": "",
+  "keep_runs": 20,
+  "auto_clean": false,
+  "welcomed": false
+}

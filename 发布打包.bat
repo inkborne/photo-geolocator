@@ -11,7 +11,7 @@ rem  runs\ 里是你的照片跑图记录——这两样绝不能进发布包。
 rem  （exe 每次运行会重建 data\，所以每次打包前都要走这一步，本脚本已自动处理。）
 rem ============================================================
 
-set "NAME=看图识地-v1.0"
+set "NAME=v1.0"
 
 if exist "dist\GeoLocator\data" (
     echo [1/3] 移走运行数据（含明文密钥与跑图记录）...
@@ -23,6 +23,11 @@ if exist "dist\GeoLocator\data" (
 )
 
 echo [2/3] 打包 dist\GeoLocator → %NAME%.zip ...
+if not exist "dist\GeoLocator\_licenses" mkdir "dist\GeoLocator\_licenses"
+copy /y "LICENSE" "dist\GeoLocator\_licenses\LICENSE" >nul
+copy /y "DISCLAIMER.md" "dist\GeoLocator\_licenses\DISCLAIMER.md" >nul
+copy /y "THIRD_PARTY_NOTICES.md" "dist\GeoLocator\_licenses\THIRD_PARTY_NOTICES.md" >nul
+if exist "THIRD_PARTY_LICENSES" robocopy "THIRD_PARTY_LICENSES" "dist\GeoLocator\_licenses\THIRD_PARTY_LICENSES" /E /NFL /NDL /NJH /NJS >nul
 powershell -NoProfile -Command "Compress-Archive -Path 'dist\GeoLocator' -DestinationPath '%NAME%.zip' -Force"
 if not exist "%NAME%.zip" (
     echo 打包失败，请看上方 PowerShell 报错。

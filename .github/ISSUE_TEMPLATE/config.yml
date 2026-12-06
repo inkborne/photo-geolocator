@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/inkborne/photo-geolocator/security/policy
+    about: Report vulnerabilities without publishing photos, keys or private locations.
+  - name: Privacy and use disclaimer
+    url: https://github.com/inkborne/photo-geolocator/blob/main/DISCLAIMER.md
+    about: Read the privacy, ethics, accuracy and liability notice first.

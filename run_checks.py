@@ -15,9 +15,8 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-TESTS = sorted(p.name for p in ROOT.glob("test_*.py"))
-# tests/ 子目录的用例也要进体检：漏掉它就等于给"全绿"开后门
-TESTS += sorted(f"tests/{p.name}" for p in (ROOT / "tests").glob("test_*.py"))
+# 所有自断言测试都在 tests/ 下，以模块方式运行，确保仓库根目录进入 sys.path。
+TESTS = sorted(f"tests.{p.stem}" for p in (ROOT / "tests").glob("test_*.py"))
 TIMEOUT = 420
 
 
@@ -42,7 +41,7 @@ def run_one(name: str) -> tuple[int, float, str]:
     t0 = time.time()
     try:
         p = subprocess.run(
-            [sys.executable, "-X", "utf8", name],
+            [sys.executable, "-X", "utf8", "-m", name],
             cwd=str(ROOT), capture_output=True, text=True,
             encoding="utf-8", errors="replace", timeout=TIMEOUT,
         )

@@ -1,11 +1,27 @@
-# 看图识地 — GeoLocator 照片定位器
+# 看图识地 · GeoLocator
 
-传一张照片，机器告诉你**这是哪拍的**：坐标、误差范围、卫星证据图和完整证据链，一份报告全给出来。
+传一张照片，机器告诉你**这是哪拍的**：坐标、误差范围、卫星证据图和完整证据链，
+一份报告全给出来。
+
+[![Latest Release](https://img.shields.io/github/v/release/inkborne/photo-geolocator?display_name=tag&label=release)](https://github.com/inkborne/photo-geolocator/releases/latest)
+[![Windows Checks](https://github.com/inkborne/photo-geolocator/actions/workflows/windows-checks.yml/badge.svg?branch=main)](https://github.com/inkborne/photo-geolocator/actions/workflows/windows-checks.yml)
+[![License](https://img.shields.io/github/license/inkborne/photo-geolocator)](LICENSE)
+
+> [!WARNING]
+> **使用前必须阅读：[隐私、伦理与使用免责声明](DISCLAIMER.md)。**
+> 照片定位可能暴露本人或他人的位置、住址、行程和身份信息。只能处理你有权处理的照片，
+> 严禁用于跟踪、骚扰、人肉搜索、监视或侵犯隐私。定位结果是概率性推断，不可作为
+> 法律、执法、新闻核验或人身安全决策的唯一证据。
+
+[**下载 v1.0.0**](https://github.com/inkborne/photo-geolocator/releases/latest) ·
+[完整免责声明](DISCLAIMER.md) ·
+[已知限制](#已知限制) ·
+[第三方许可](THIRD_PARTY_NOTICES.md)
 
 > **English** — GeoLocator is a Windows desktop tool (Python + Tkinter) that answers *where was this photo taken?* It fuses EXIF GPS, OCR (vision model or offline RapidOCR), four reverse-image search engines, offline lookup tables and a satellite-verification pass, then reports a coordinate with an error radius and a full evidence chain. Ships as a single portable folder, no install needed. Honest about its limits — it says what it cannot verify instead of guessing. MIT licensed.
 
-![主窗口](<./界面-主窗口.png>)
-![取证摘要与 EXIF](<./界面-取证摘要-EXIF.png>)
+![主窗口](docs/screenshots/main-window.png)
+![取证摘要与 EXIF](docs/screenshots/evidence-exif.png)
 
 （打包后 exe 真实运行截图。）
 
@@ -28,7 +44,7 @@
 
 ### 方式一：下载 exe（不用装 Python）
 
-1. 从 [Releases](../../releases) 下载压缩包，解压后双击 `GeoLocator\GeoLocator.exe`（onedir，约 335 MB，Windows 10/11，已处理高 DPI 缩放）。
+1. 从 [Releases](https://github.com/inkborne/photo-geolocator/releases/latest) 下载压缩包，解压后双击 `GeoLocator\GeoLocator.exe`（onedir，约 335 MB，Windows 10/11，已处理高 DPI 缩放）。
    - 也可以把图片直接拖到 exe 图标上，或用「打开方式」选它，程序自动载入并开始定位。
 2. 点「设置」→ 填 DeepSeek API Key（`sk-` 开头，在 <https://platform.deepseek.com> 申请；Base URL 默认 `https://api.deepseek.com`）。
 3. 点「选择图片…」→ 选照片 → 点「开始定位」。
@@ -113,8 +129,8 @@ GeoLocator.exe "C:\path\to\photo.jpg"                       :: 开界面并自�
 # 本地体检（依赖、语法、关键链路）
 .venv\Scripts\python.exe run_checks.py
 
-# 测试（多数不需要 Key，联网取证类会真实调用）
-.venv\Scripts\python.exe -m pytest test_*.py -q
+# 全量自断言测试（33 个测试模块）
+.venv\Scripts\python.exe run_checks.py
 ```
 
 ### 重新打包
@@ -167,14 +183,14 @@ dist\GeoLocator\GeoLocator.exe --selftest data\fixtures\gugong.jpg
 │   └── ui.py / dnd.py        Tkinter 界面 / 窗口拖拽
 ├── assets\                   ← 查表数据（来自 geo-sleuth，MIT）+ 程序图标
 ├── data\fixtures\            ← 测试样图（随仓库提交；其余 data\ 运行数据已被 .gitignore）
-├── tests\                    ← tests/ 子目录用例（run_checks 一并收集）
+├── docs\screenshots\         ← README 截图
+├── tests\                    ← 33 个自断言测试模块，由 run_checks 统一执行
 ├── run.py                    入口（GUI / 带图启动 / --selftest / --version）
 ├── run_checks.py             本机体检：跑全部 test_* 并写 体检输出.txt
 ├── GeoLocator.spec           PyInstaller 配置
 ├── version_info.txt          exe 版本资源（属性页显示的版本/名称）
 ├── requirements.txt
-└── test_*.py                 30+ 个自断言回归：取消、降级、排名、收口、界面、
-                              反搜链、证书拦截、GPS 短路、坐标回填……
+└── THIRD_PARTY_NOTICES.md    第三方组件、地图数据和查表数据许可说明
 ```
 
 ---
@@ -187,4 +203,5 @@ dist\GeoLocator\GeoLocator.exe --selftest data\fixtures\gugong.jpg
 - 本程序为本地工具，定位结果请自行复核
 
 本项目以 **MIT 许可证**发布，见 [LICENSE](./LICENSE)。
-（上游 [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) 同为 MIT，查表数据沿用其许可。）
+（上游 [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) 同为 MIT，完整许可见
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。）

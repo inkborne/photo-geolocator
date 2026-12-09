@@ -5,18 +5,14 @@
 <a href="https://github.com/inkborne/photo-geolocator/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/inkborne/photo-geolocator?display_name=tag&label=release&style=flat-square"></a>
 <a href="https://github.com/inkborne/photo-geolocator/actions/workflows/windows-checks.yml"><img alt="Windows Checks" src="https://github.com/inkborne/photo-geolocator/actions/workflows/windows-checks.yml/badge.svg?branch=main"></a>
 <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/inkborne/photo-geolocator?style=flat-square&color=16A34A"></a>
-
 <br>
-
 <img alt="Windows 10/11 x64" src="https://img.shields.io/badge/Windows-10%2F11_x64-0078D4?style=flat-square&logo=windows11&logoColor=white">
 <img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white">
 <img alt="Tkinter" src="https://img.shields.io/badge/GUI-Tkinter-3776AB?style=flat-square&logo=python&logoColor=white">
 <img alt="DeepSeek Vision" src="https://img.shields.io/badge/Vision-DeepSeek_Flash-6F42C1?style=flat-square">
 <img alt="RapidOCR" src="https://img.shields.io/badge/OCR-RapidOCR-5B21B6?style=flat-square">
 <img alt="Playwright" src="https://img.shields.io/badge/automation-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
-
 <br>
-
 <img alt="EXIF and GPS" src="https://img.shields.io/badge/evidence-EXIF_%2B_GPS-0F766E?style=flat-square">
 <img alt="Four reverse-image search engines" src="https://img.shields.io/badge/reverse_search-4_engines-E11D48?style=flat-square">
 <img alt="Satellite verification" src="https://img.shields.io/badge/verification-Satellite-0284C7?style=flat-square">

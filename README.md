@@ -1,11 +1,36 @@
 # 看图识地 · GeoLocator
 
+<div align="center">
+
+<a href="https://github.com/inkborne/photo-geolocator/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/inkborne/photo-geolocator?display_name=tag&label=release&style=flat-square"></a>
+<a href="https://github.com/inkborne/photo-geolocator/actions/workflows/windows-checks.yml"><img alt="Windows Checks" src="https://github.com/inkborne/photo-geolocator/actions/workflows/windows-checks.yml/badge.svg?branch=main"></a>
+<a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/inkborne/photo-geolocator?style=flat-square&color=16A34A"></a>
+
+<br>
+
+<img alt="Windows 10/11 x64" src="https://img.shields.io/badge/Windows-10%2F11_x64-0078D4?style=flat-square&logo=windows11&logoColor=white">
+<img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="Tkinter" src="https://img.shields.io/badge/GUI-Tkinter-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="DeepSeek Vision" src="https://img.shields.io/badge/Vision-DeepSeek_Flash-6F42C1?style=flat-square">
+<img alt="RapidOCR" src="https://img.shields.io/badge/OCR-RapidOCR-5B21B6?style=flat-square">
+<img alt="Playwright" src="https://img.shields.io/badge/automation-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
+
+<br>
+
+<img alt="EXIF and GPS" src="https://img.shields.io/badge/evidence-EXIF_%2B_GPS-0F766E?style=flat-square">
+<img alt="Four reverse-image search engines" src="https://img.shields.io/badge/reverse_search-4_engines-E11D48?style=flat-square">
+<img alt="Satellite verification" src="https://img.shields.io/badge/verification-Satellite-0284C7?style=flat-square">
+<img alt="Evidence chain" src="https://img.shields.io/badge/output-Evidence_Chain-7C3AED?style=flat-square">
+<img alt="33 test modules" src="https://img.shields.io/badge/tests-33_modules-16A34A?style=flat-square">
+<img alt="Portable folder" src="https://img.shields.io/badge/package-Portable_Folder-475569?style=flat-square">
+<img alt="Local first" src="https://img.shields.io/badge/runtime-Local--First-0F766E?style=flat-square">
+<a href="https://github.com/inkborne/photo-geolocator/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/inkborne/photo-geolocator?style=flat-square&label=last%20commit"></a>
+<a href="https://github.com/inkborne/photo-geolocator"><img alt="Repository size" src="https://img.shields.io/github/repo-size/inkborne/photo-geolocator?style=flat-square&label=repo"></a>
+
+</div>
+
 传一张照片，机器告诉你**这是哪拍的**：坐标、误差范围、卫星证据图和完整证据链，
 一份报告全给出来。
-
-[![Latest Release](https://img.shields.io/github/v/release/inkborne/photo-geolocator?display_name=tag&label=release)](https://github.com/inkborne/photo-geolocator/releases/latest)
-[![Windows Checks](https://github.com/inkborne/photo-geolocator/actions/workflows/windows-checks.yml/badge.svg?branch=main)](https://github.com/inkborne/photo-geolocator/actions/workflows/windows-checks.yml)
-[![License](https://img.shields.io/github/license/inkborne/photo-geolocator)](LICENSE)
 
 > [!WARNING]
 > **使用前必须阅读：[隐私、伦理与使用免责声明](DISCLAIMER.md)。**
